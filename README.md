@@ -3,10 +3,17 @@
 A small Python project where I look at college majors in the USA and their salaries, using pandas and matplotlib charts.
 
 ## Data
-`recent-grads.csv` from FiveThirtyEight:
+Dataset: "College Majors" by FiveThirtyEight
 https://github.com/fivethirtyeight/data/tree/master/college-majors
 
-The data is under the CC BY 4.0 license (credit: FiveThirtyEight).
+Download the CSV file:
+https://raw.githubusercontent.com/fivethirtyeight/data/master/college-majors/recent-grads.csv
+
+File: `recent-grads.csv` (recent graduates, ages under 28). It is also in this repository, so you can download it from here.
+
+Credit: The data is from FiveThirtyEight, made for their story "The Economic Guide To Picking A College Major". FiveThirtyEight says all data is from the American Community Survey 2010-2012 Public Use Microdata Series.
+
+License: The data is under the CC BY 4.0 license (credit: FiveThirtyEight). My code is under Apache 2.0.
 
 ## Questions I answered
 1. How many majors are there?
